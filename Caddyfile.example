@@ -1,0 +1,4 @@
+# Replace relay.example.com with your own domain/subdomain.
+relay.example.com {
+    reverse_proxy 127.0.0.1:8765
+}

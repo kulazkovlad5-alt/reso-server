@@ -1,0 +1,15 @@
+[Unit]
+Description=R.E.S.O. Mobile relay server
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/reso-relay/server
+ExecStart=/usr/bin/python3 /opt/reso-relay/server/relay_server.py
+Restart=always
+RestartSec=3
+User=reso
+Environment=PORT=8765
+
+[Install]
+WantedBy=multi-user.target
